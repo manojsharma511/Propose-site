@@ -28,7 +28,8 @@ const ExperienceContext = createContext(null);
 // 22 = Relationship Counter
 // 23 = Love Letter
 // 24 = Secret Final & Replay
-export const TOTAL_CHAPTERS = 25;
+// 25 = Made By — Creator Profile
+export const TOTAL_CHAPTERS = 26;
 
 export const ExperienceProvider = ({ children }) => {
   const [currentChapter, setCurrentChapter] = useState(0);

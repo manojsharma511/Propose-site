@@ -50,7 +50,7 @@ export const GrandProposal = () => {
       if (Date.now() < end) requestAnimationFrame(frame);
     };
     frame();
-    setTimeout(() => nextChapter(), 800);
+    setTimeout(() => nextChapter(), 3500);
   };
 
   const handleMaybe = () => {

@@ -16,7 +16,6 @@ export const ProposalBeat = ({ beatId }) => {
   const { nextChapter, setMascotEmotion, incrementProposalCount, setProposalAnswer, setYesEarly, triggerReaction } = useExperience();
   const { playHeartbeat, playSparkle, playVictory } = useSoundEffects();
   const [phase, setPhase] = useState('pre'); // pre | question | reaction
-  const [noClicked, setNoClicked] = useState(false);
 
   const beat = proposalBeats.find(b => b.id === beatId);
 
@@ -47,9 +46,8 @@ export const ProposalBeat = ({ beatId }) => {
   };
 
   const handleNoClick = () => {
-    setNoClicked(true);
     triggerReaction('sad');
-    setTimeout(() => setNoClicked(false), 2000);
+    nextChapter();
   };
 
   if (!beat) return null;

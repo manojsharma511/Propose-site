@@ -1,6 +1,7 @@
 import React, { Suspense, lazy } from 'react';
 import { useExperience } from '../context/ExperienceContext';
 import { AudioPlayer } from '../components/AudioPlayer';
+import { Watermark } from '../components/Watermark/Watermark';
 import { Mascot } from '../components/Mascot/Mascot';
 import { SideCharacter, ReactionBurst } from '../components/SideCharacter';
 import { AnimatePresence, motion } from 'framer-motion';
@@ -22,6 +23,7 @@ const RelationshipCounter = lazy(() => import('../components/RelationshipCounter
 const LoveLetter = lazy(() => import('../components/LoveLetter').then(m => ({ default: m.LoveLetter })));
 const SecretFinal = lazy(() => import('../components/SecretReveal/SecretFinal').then(m => ({ default: m.SecretFinal })));
 const InteractiveHeart = lazy(() => import('../components/HeartCheck/InteractiveHeart').then(m => ({ default: m.InteractiveHeart })));
+const MadeBy = lazy(() => import('../components/MadeBy/MadeBy').then(m => ({ default: m.MadeBy })));
 
 // Chapter configuration — maps chapter index to component + side character settings
 const CHAPTERS = [
@@ -76,6 +78,8 @@ const CHAPTERS = [
   { component: () => <LoveLetter />, left: 'emotional', right: 'love', bg: 'dark' },
   // 24: Secret Final
   { component: () => <SecretFinal />, left: 'laughing', right: 'love', bg: 'dark' },
+  // 25: Made By — Creator Profile
+  { component: () => <MadeBy />, left: 'happy', right: 'love', bg: 'dark' },
 ];
 
 const SIDE_CHAR_TEXTS = {
@@ -170,6 +174,7 @@ export const RomanticExperience = () => {
 
       {/* Background Music Player */}
       <AudioPlayer />
+      <Watermark />
     </div>
   );
 };
