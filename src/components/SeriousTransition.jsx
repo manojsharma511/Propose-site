@@ -22,10 +22,10 @@ export const SeriousTransition = () => {
   useEffect(() => {
     setMascotEmotion('dramatic');
     if (idx < lines.length - 1) {
-      const t = setTimeout(() => { setIdx(i => i + 1); playPop(); }, 1100);
+      const t = setTimeout(() => { setIdx(i => i + 1); playPop(); }, 2200);
       return () => clearTimeout(t);
     } else {
-      const t = setTimeout(() => setDone(true), 1100);
+      const t = setTimeout(() => setDone(true), 2200);
       return () => clearTimeout(t);
     }
   }, [idx]);

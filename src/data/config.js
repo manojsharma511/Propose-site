@@ -41,9 +41,9 @@ export const romanticConfig = {
   // 5. AUDIO & VOICE SETTINGS
   audio: {
     musicEnabled: true,
-    musicSrc: "/music/our-song.mp3",    // Replace with actual song
-    musicTitle: "Humara Gaana",
-    musicArtist: "❤️",
+    musicSrc: "/music/hauhai_aaj_pehi_baar.mp3",
+    musicTitle: "Hauhai Aaj Pehi Baar",
+    musicArtist: "Apna Gaana ❤️",
     // Human voice files (place in public/audio/voice/)
     // If files don't exist, browser TTS is used as fallback
     voiceFiles: {

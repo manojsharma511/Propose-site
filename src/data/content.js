@@ -70,8 +70,8 @@ export const content = {
 
   // Music Configuration
   musicTrack: {
-    title: "Our Song",
-    artist: "A Special Melody",
-    src: "/music/our-song.mp3"
+    title: "Hauhai Aaj Pehi Baar",
+    artist: "Apna Gaana ❤️",
+    src: "/music/hauhai_aaj_pehi_baar.mp3"
   }
 };

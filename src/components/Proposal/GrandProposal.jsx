@@ -31,7 +31,7 @@ export const GrandProposal = () => {
   useEffect(() => {
     setMascotEmotion('dramatic');
     if (beatIdx < beats.length - 1 && !launched) {
-      const t = setTimeout(() => setBeatIdx(i => i + 1), beatIdx === 0 ? 1200 : 900);
+      const t = setTimeout(() => setBeatIdx(i => i + 1), beatIdx === 0 ? 1800 : 2200);
       return () => clearTimeout(t);
     }
     if (beatIdx === beats.length - 1) setLaunched(true);
